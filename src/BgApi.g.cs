@@ -3151,7 +3151,7 @@ namespace BgApiDriver {
         public class ble_msg_attributes_value_evt_t : BgApiEvent
         {
             public int connection;
-            public int reason;
+            public attributes_attribute_change_reason reason;
             public int handle;
             public int offset;
             public byte[] value;
@@ -3168,15 +3168,15 @@ namespace BgApiDriver {
         public class ble_msg_attributes_status_evt_t : BgApiEvent
         {
             public int handle;
-            public int flags;
+            public attributes_attribute_status_flag flags;
         }
 
         public class ble_msg_connection_status_evt_t : BgApiEvent
         {
             public int connection;
-            public int flags;
+            public connection_connstatus flags;
             public bd_addr address;
-            public int address_type;
+            public gap_address_type address_type;
             public int conn_interval;
             public int timeout;
             public int latency;
@@ -3250,7 +3250,7 @@ namespace BgApiDriver {
         {
             public int connection;
             public int atthandle;
-            public int type;
+            public attclient_attribute_value_types type;
             public byte[] value;
         }
 
@@ -3289,7 +3289,7 @@ namespace BgApiDriver {
             public int bond;
             public int keysize;
             public int mitm;
-            public int keys;
+            public sm_bonding_key keys;
         }
 
         public class ble_msg_gap_scan_response_evt_t : BgApiEvent
